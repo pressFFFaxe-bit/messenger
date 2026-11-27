@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Chat shield silhouette centered in 66dp safe zone -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M34,30 H74 C78.4,30 82,33.6 82,38 V64 C82,68.4 78.4,72 74,72 H52 L39,82 V72 H34 C29.6,72 26,68.4 26,64 V38 C26,33.6 29.6,30 34,30 Z" />
+    <!-- Mesh network links inside bubble -->
+    <path
+        android:pathData="M41,45 L67,45 L54,60 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#0D1520"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Mesh nodes -->
+    <path
+        android:fillColor="#0D1520"
+        android:pathData="M41,40 A5,5 0 1,0 41,50 A5,5 0 1,0 41,40 Z" />
+    <path
+        android:fillColor="#0D1520"
+        android:pathData="M67,40 A5,5 0 1,0 67,50 A5,5 0 1,0 67,40 Z" />
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M54,55 A5.5,5.5 0 1,0 54,66 A5.5,5.5 0 1,0 54,55 Z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "MeshChat",
+  "description": "Decentralized P2P mesh messenger with embedded Tailscale tsnet userspace networking, Ktor CIO server, and 1-to-1 bridge.py protocol compatibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

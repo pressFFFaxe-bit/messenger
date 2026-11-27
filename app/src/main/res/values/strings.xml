@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">MeshChat</string>
+    <string name="notification_channel_name">MeshChat P2P Узел</string>
+    <string name="notification_channel_desc">Поддерживает узел Tailscale tsnet, сервер Ktor CIO (порт 8000) и WebSocket активными при выключенном экране</string>
+    <string name="notification_title">MeshChat P2P активен</string>
+    <string name="notification_action_stop">Остановить узел</string>
+
+    <string name="tailscale_title">Tailscale Userspace (tsnet)</string>
+    <string name="tailscale_subtitle">Изолированный узел без системного Android VPN</string>
+    <string name="tailscale_open_browser">Открыть ссылку входа в браузере</string>
+    <string name="tailscale_start_interactive">Запустить браузерный вход</string>
+    <string name="tailscale_auth_key_label">Быстрый вход по Auth Key</string>
+    <string name="tailscale_auth_key_hint">tskey-auth-kXXXXXXXX-YYYYYYYY</string>
+    <string name="tailscale_hostname_label">Имя узла в Tailnet</string>
+    <string name="tailscale_connect_key">Подключить по Auth Key</string>
+    <string name="tailscale_continue_node">Перейти к регистрации узла</string>
+    <string name="tailscale_continue_local">Продолжить в локальном / LAN режиме</string>
+
+    <string name="auth_title">Узел MeshChat</string>
+    <string name="auth_tab_register">Регистрация</string>
+    <string name="auth_tab_login">Вход</string>
+    <string name="auth_login_label">Логин</string>
+    <string name="auth_password_label">Пароль</string>
+    <string name="auth_device_name_label">Имя устройства</string>
+    <string name="auth_endpoint_label">Endpoint (IP:8000)</string>
+    <string name="auth_register_submit">Зарегистрировать узел</string>
+    <string name="auth_login_submit">Войти в узел</string>
+
+    <string name="lobby_title">Комнаты P2P</string>
+    <string name="lobby_device_key">Ваш Device Key</string>
+    <string name="lobby_create_room">Создать новую комнату</string>
+    <string name="lobby_join_section">Подключиться к существующей комнате</string>
+    <string name="lobby_room_key_label">Room Key (ROOM-XXXX-XXXX)</string>
+    <string name="lobby_peer_endpoint_label">Endpoint активного пира (100.x.y.z:8000)</string>
+    <string name="lobby_join_submit">Подключиться к комнате</string>
+    <string name="lobby_logout">Выйти из аккаунта</string>
+
+    <string name="chat_empty_title">Комната готова к обмену</string>
+    <string name="chat_empty_subtitle">Отправьте текст или фото — синхронизация идёт напрямую через P2P gossip и WebSocket</string>
+    <string name="chat_input_hint">Сообщение...</string>
+    <string name="chat_clear_confirm_title">Очистить чат на всех узлах?</string>
+    <string name="chat_clear_confirm_body">Будут созданы tombstones и разосланы всем пирам комнаты. Локальные медиафайлы также будут удалены.</string>
+    <string name="chat_clear_action">Очистить</string>
+    <string name="chat_cancel_action">Отмена</string>
+    <string name="chat_copy">Копировать</string>
+    <string name="chat_copied">Скопировано</string>
+    <string name="chat_download_original">Скачать оригинал</string>
+    <string name="chat_close">Закрыть</string>
+</resources>
